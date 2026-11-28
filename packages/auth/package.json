@@ -1,0 +1,25 @@
+{
+  "name": "@vitalis-ai/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/infra": "^0.2.12",
+    "@vitalis-ai/db": "workspace:*",
+    "@vitalis-ai/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@vitalis-ai/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
